@@ -13,7 +13,7 @@ This changes the name of the bone.
 
 ### Texture
 Here is where you can link any texture to the bone. 
-The textures are loaded from the [Asset Browser](https://github.com/EarringPranksStudios/Tangent/wiki/Inspector)
+The textures are loaded from the [Asset Browser](https://github.com/EarringPranksStudios/Tangent/wiki/Asset-Browser)
 
 ### IK Bone
 Checking this box will make this bone act as an inverse kinematic bone.
