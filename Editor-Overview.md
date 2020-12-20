@@ -1,4 +1,3 @@
-# Editor Overview
 
 After loading a project you will be presented with this view. 
 
