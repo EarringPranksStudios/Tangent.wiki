@@ -4,3 +4,5 @@
 ## Welcome to the Tangent wiki!
 
 #### [Click here](https://github.com/EarringPranksStudios/Tangent/wiki/New-Project) to get started
+
+Have a feature request? [Submit an issue](https://github.com/EarringPranksStudios/Tangent/issues/new)
