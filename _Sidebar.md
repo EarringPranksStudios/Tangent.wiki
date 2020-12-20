@@ -1,3 +1,4 @@
 ### Getting started
 * [New Project](https://github.com/EarringPranksStudios/Tangent/wiki/New-Project)
 * [Editor Overview](https://github.com/EarringPranksStudios/Tangent/wiki/Editor-Overview)
+* [Bones](https://github.com/EarringPranksStudios/Tangent/wiki/Bones)
