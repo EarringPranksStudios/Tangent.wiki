@@ -3,3 +3,4 @@
 * [Editor Overview](https://github.com/EarringPranksStudios/Tangent/wiki/Editor-Overview)
 * [Bones](https://github.com/EarringPranksStudios/Tangent/wiki/Bones)
 * [Inspector](https://github.com/EarringPranksStudios/Tangent/wiki/Inspector)
+* [Sprite Order]()
