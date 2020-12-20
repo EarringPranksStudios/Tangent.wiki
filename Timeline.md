@@ -6,10 +6,12 @@ the timeline also shows you each bone's name and the key frames that are set to 
 ![timeline controls](https://raw.githubusercontent.com/EarringPranksStudios/Tangent/main/Media/Screenshots/timeline%20controls.png?token=ACC5YM56ZNYAC6OQXEQSDYC75DSEY)
 
 Going from left to right
-***Go back by one frame***
-*** Pause animation***
-*** Play animation***
-*** Go forward by one frame***
+- ***Go back by one frame***
+- ***Pause animation*** 
+- ***Play animation***
+- ***Go forward by one frame***
+
+*hotkey for play/pause is 'Enter'*
 
 Below the pause button there is an indicator that shows you the current frame out of the total frames. To change the number of total frames click and edit the total frames textbox. 
 
