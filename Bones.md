@@ -22,3 +22,8 @@ You can begin creating bones by dragging them out on the screen. (left click and
 
 To link a bone to another enter bone creation mode and click and drag on your desired link's tail. 
 
+# Inverse Kinematic Bones
+
+Inverse Kinematic helps to create more natural looking animations. In order to enable an inverse kinematic bone toggle the "IK Bone" option in the [inspector](https://github.com/EarringPranksStudios/Tangent/wiki/Inspector).
+
+![IK](https://github.com/EarringPranksStudios/Tangent/blob/main/Media/Gifs/inverse_kinematics.gif)
