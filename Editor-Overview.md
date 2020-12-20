@@ -97,8 +97,36 @@ Sprites are loaded here. In order to load a sprite right click the control and s
 "Import Folder" to import a folder and it's contents
 
 ## 4 Timeline
-The timeline 
+![Timeline](https://raw.githubusercontent.com/EarringPranksStudios/Tangent/main/Media/Screenshots/Timeline.png?token=ACC5YM5AJHRAS7WJGAWMWXC75DRHS)
+The timeline allows you to pause, play, step forward and step backwards animations. 
+the timeline also shows you each bone's name and the key frames that are set to them 
+
+To delete a key frame simply right click and click delete. 
+
+
+### Timeline controls
+
+![timeline controls](https://raw.githubusercontent.com/EarringPranksStudios/Tangent/main/Media/Screenshots/timeline%20controls.png?token=ACC5YM56ZNYAC6OQXEQSDYC75DSEY)
+
+Going from left to right
+***Go back by one frame***
+*** Pause animation***
+*** Play animation***
+*** Go forward by one frame***
+
+Below the pause button there is an indicator that shows you the current frame out of the total frames. To change the number of total frames click and edit the total frames textbox. 
+
 
 ## 5. Bone Hierarchy 
 
+![Bone Hierarchy](https://github.com/EarringPranksStudios/Tangent/blob/main/Media/Screenshots/Hierachy_detailed.png)
+
+The Bone Hierarchy visualizes the parent/child relationship between bones. You can select a bone here and it will select it in the editor as well as the timeline. 
+
 ## 6. Sprite Order
+
+![sprite order](https://github.com/EarringPranksStudios/Tangent/blob/main/Media/Gifs/sprite%20order%20gif.gif)
+
+The sprite order controls what order each sprite is drawn. 
+This is useful for when a sprite is being drawn under another. 
+To change the order simply click and drag whatever sprite you want to change the order of. 
