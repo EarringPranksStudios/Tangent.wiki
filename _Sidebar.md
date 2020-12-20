@@ -5,3 +5,4 @@
 * [Inspector](https://github.com/EarringPranksStudios/Tangent/wiki/Inspector)
 * [Sprite Order](https://github.com/EarringPranksStudios/Tangent/wiki/Sprite-Order)
 * [Asset Browser](https://github.com/EarringPranksStudios/Tangent/wiki/Asset-Browser)
+* [Timeline](https://github.com/EarringPranksStudios/Tangent/wiki/Timeline)
