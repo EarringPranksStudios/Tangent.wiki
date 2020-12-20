@@ -25,7 +25,7 @@ To select a bone left click either the head or the tail.
 If you want to translate the bone first select it then left click and hold the head. 
 If you want to rotate a bone right click and hold the tail. 
 
-For more information on bones [click here]
+**For more information on bones [click here](https://github.com/EarringPranksStudios/Tangent/wiki/Bones)**
 
 ### Toolbox
 The toolbox holds everything needed to create and edit bones. 
