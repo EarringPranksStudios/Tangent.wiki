@@ -1,3 +1,4 @@
-<div style="text-align:center"><img src="Media/Images/TangentLogo025x.png" /></div>
+
+![TangentLogo](Media/Images/TangentLogo025x.png)
 
 Welcome to the Tangent wiki!
