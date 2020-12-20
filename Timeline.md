@@ -13,6 +13,8 @@ Going from left to right
 
 Below the pause button there is an indicator that shows you the current frame out of the total frames. To change the number of total frames click and edit the total frames textbox. 
 
+![timeline resize](https://github.com/EarringPranksStudios/Tangent/blob/main/Media/Gifs/timeline_resize.gif)
+
 ## Key Frames
 
 To insert a key frame first move the scrubber into the desired place in time. Then move the desired bones to where you want them to be at that point in time. Once everything is in order, press the "Insert key frame" button in the inspector for each bone moved. 
