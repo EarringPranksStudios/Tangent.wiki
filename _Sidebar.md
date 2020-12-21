@@ -6,4 +6,4 @@
 * [Sprite Order](https://github.com/EarringPranksStudios/Tangent/wiki/Sprite-Order)
 * [Asset Browser](https://github.com/EarringPranksStudios/Tangent/wiki/Asset-Browser)
 * [Timeline](https://github.com/EarringPranksStudios/Tangent/wiki/Timeline)
-* [Exporting](https://github.com/EarringPranksStudios/Tangent/wiki/Exproting)
+* [Exporting](https://github.com/EarringPranksStudios/Tangent/wiki/Exporting)
