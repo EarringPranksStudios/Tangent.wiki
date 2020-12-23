@@ -52,7 +52,8 @@ The checkbox with the circle in the square allows you to define a region for ren
 ![Inspector](https://github.com/EarringPranksStudios/Tangent/blob/main/Media/Screenshots/inspector.png)
 
 The inspector is where you can set the properties for a selected bone.
-Starting from the top
+
+For more information [click here](https://github.com/EarringPranksStudios/Tangent/wiki/Inspector)
 
 ### Name
 This changes the name of the bone. 
