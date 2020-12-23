@@ -1,4 +1,4 @@
-[animation panel](https://github.com/EarringPranksStudios/Tangent/blob/main/Media/Screenshots/AnimationsPanel_2.png)
+![animation panel](https://github.com/EarringPranksStudios/Tangent/blob/main/Media/Screenshots/AnimationsPanel_2.png)
 
 The animation panel is where you can create new animations for your character's rig. 
 
