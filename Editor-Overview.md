@@ -1,7 +1,7 @@
 
 After loading a project you will be presented with this view. 
 
-![editor](https://raw.githubusercontent.com/EarringPranksStudios/Tangent/main/Media/Screenshots/fulleditorview.png?token=ACC5YMZYYDB5IGBZULWKMYK75DMCI)
+![editor](https://github.com/EarringPranksStudios/Tangent/blob/main/Media/Screenshots/fulleditorview.png)
 
 Lets go over each of these controls
 
