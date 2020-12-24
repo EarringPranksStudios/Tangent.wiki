@@ -144,7 +144,7 @@ To change the order simply click and drag whatever sprite you want to change the
 
 ## 6. Animations 
 
-[animation panel](https://github.com/EarringPranksStudios/Tangent/blob/main/Media/Screenshots/AnimationsPanel_2.png)
+![animation panel](https://github.com/EarringPranksStudios/Tangent/blob/main/Media/Screenshots/AnimationsPanel_2.png)
 
 This is where you can create additional animations for your character's rig. 
 
