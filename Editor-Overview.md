@@ -54,6 +54,7 @@ The checkbox with the circle in the square allows you to define a region for ren
 The inspector is where you can set the properties for a selected bone.
 
 For more information [click here](https://github.com/EarringPranksStudios/Tangent/wiki/Inspector)
+As a note, any button with the key icon next to it can be added as a key frame. 
 
 ### Name
 This changes the name of the bone. 
@@ -84,7 +85,13 @@ Sets the y offset of the selected sprite relative to the bone
 ### Angle
 Sets the angle of the selected sprite.
 
-### Insert Key Frame
+### Position
+Inserts a key frame for the bone's position
+
+### Rotation
+Inserts a key frame for the bone's rotation
+
+### Position + Rotation
 Inserts a key frame at the current frame in the timeline. 
 The keyframe will save the bones current position and rotation. 
 
