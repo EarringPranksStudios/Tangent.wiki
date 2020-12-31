@@ -1,23 +1,22 @@
-Currently there are 3 export options
+Currently there are 4 export options
 
 - JSON 
 - PNGs
 - GIF
+- Sprite sheet 
 
 To view these export options click on the button that says "Export" on the top left bar. 
 
-![options](https://github.com/EarringPranksStudios/Tangent/blob/main/Media/Screenshots/export_button.png)
+This will show the export window where you will define the region that will be rendered.
 
-## Rendering
-
-For rendering PNGs and GIF you need to first define a render area. 
-
-Expand the toolbox and enable the render selection checkbox. *(The circle inscribed in the square)*
-
-Once checked, a rectangle with 4 red squares will appear. You can use these to select what area you'd like to render
-
-![render selection](https://github.com/EarringPranksStudios/Tangent/blob/main/Media/Gifs/render%20selecetion.gif)
+![exporting](https://github.com/EarringPranksStudios/Tangent/blob/main/Media/Gifs/exporting.gif)
 
 #### Exported Gif
 
-![exported gif](https://github.com/EarringPranksStudios/Tangent/blob/main/Media/Gifs/intro.gif)
+![exported gif](https://github.com/EarringPranksStudios/Tangent/blob/main/Media/Gifs/pdude.gif)
+
+#### Exported Sprite Sheet
+
+![ssheet](https://github.com/EarringPranksStudios/Tangent/blob/main/Media/Screenshots/spritesheet.png)
+
+
