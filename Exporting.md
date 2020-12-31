@@ -5,7 +5,7 @@ Currently there are 4 export options
 - GIF
 - Sprite sheet 
 
-To view these export options click on the button that says "Export" on the top left bar. 
+To begin exporting click on the menu button that says "Export" on the top left bar. 
 
 This will show the export window where you will define the region that will be rendered.
 
